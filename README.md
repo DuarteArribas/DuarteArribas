@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm Duarte Arribas 👋</h1>
-<h3 align="center">Software Engineer · DevOps · GNSS data systems</h3>
+<h3 align="center">Software Engineer · DevOps</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
