@@ -23,13 +23,3 @@
   <br />
   <img src="https://skillicons.dev/icons?i=linux,docker,git,gitlab,githubactions,aws,terraform,ansible,redis,rabbitmq&perline=9" alt="Tools" />
 </p>
-
-<!--
-### 📊 GitHub stats
-Most of my work lives in private GitLab repos, so these cards undersell my activity.
-Uncomment if you want them back.
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=duartearribas&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-</p>
--->
