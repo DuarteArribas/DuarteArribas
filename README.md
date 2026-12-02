@@ -16,24 +16,12 @@
 - 🔐 Into cybersecurity and networking
 - 📍 Covilhã, Portugal
 
-### 🚀 What I've built
-
-- **GNSS raw → RINEX converter**: written from scratch, now used across the company's whole software stack
-- **Data pipeline refactor**: sole developer on the rewrite of our station data pipeline, from design to migration
-- **Containerised infrastructure**: dockerised the stack and set up CI/CD for automated builds and deployments
-
-### 🌱 Currently learning
-
-AWS · Terraform · Ansible · Kubernetes
-
 ### 🛠️ Languages and tools
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,c,java,bash,flask,mysql,sqlite,html,css&perline=9" alt="Languages" />
   <br />
-  <img src="https://skillicons.dev/icons?i=linux,docker,git,gitlab,githubactions,nginx,arduino&perline=9" alt="Tools" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=aws,terraform,ansible,kubernetes&perline=9" alt="Learning" />
+  <img src="https://skillicons.dev/icons?i=linux,docker,git,gitlab,githubactions,aws,terraform,ansible,redis,rabbitmq&perline=9" alt="Tools" />
 </p>
 
 <!--
