@@ -10,7 +10,7 @@
 
 ### 🛰️ About me
 
-- 💼 Head of development at **MIRASpaco**, building the software behind GNSS and tide-gauge monitoring stations (Septentrio receivers, SBF/RINEX data)
+- 💼 Head of development at **MIRASpaco**, building the software behind GNSS, tide-gauge, and Meteorologic monitoring stations (Septentrio receivers, SBF/RINEX data)
 - ⚙️ I own the full path from code to production: pipelines, Docker, CI/CD, AWS, Ansible, Terraform and Linux servers
 - 🎓 MSc in Computer Science and Engineering, Universidade da Beira Interior
 - 🔐 Into cybersecurity and networking
